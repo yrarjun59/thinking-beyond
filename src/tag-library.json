@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T10:20:25.899Z",
+  "generatedAt": "2026-11-30T11:33:42.146Z",
   "canonicalTags": [
     {
       "name": "Sanjib Subba",
@@ -665,7 +665,7 @@
       "aliases": [],
       "type": "concept",
       "description": "",
-      "usageCount": 1,
+      "usageCount": 2,
       "status": "approved"
     },
     {
@@ -1639,6 +1639,42 @@
       "description": "",
       "usageCount": 1,
       "status": "approved"
+    },
+    {
+      "name": "Susma Chaudhary",
+      "slug": "susma-chaudhary",
+      "aliases": [],
+      "type": "entity",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Kun Khmer",
+      "slug": "kun-khmer",
+      "aliases": [],
+      "type": "industry",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Combat sports",
+      "slug": "combat-sports",
+      "aliases": [],
+      "type": "industry",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Competition pressure",
+      "slug": "competition-pressure",
+      "aliases": [],
+      "type": "problem",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
     }
   ],
   "episodes": {
@@ -2577,15 +2613,94 @@
     },
     "ep-8-8e3931": {
       "episodeId": "ep-8-8e3931",
+      "title": "Reality of World champions In Nepal | pressure Handeling | Failure | challenges| Future | |S1-Ep9|",
+      "guest": "Susma Chaudhary",
+      "transcript": "(No captions are available for this video. Do NOT invent topics and do not rely on assumptions about the guest. Derive tags strictly by dissecting the episode title and description below: extract the guest name, the core topic words, and important subjects actually named there. Only include a tag when it is explicitly named or unambiguously central in those sources. Never assign two tags that repeat the same idea — each tag must be a distinct subject.)\n\nEpisode description:\nToday we sat down with Lady Star Susma chaudhary. She is the first lady from Nepal to win  gold-medal at the 6th Kun Khmer World Championship stands as a proud moment for Nepal. Her achievement serves as an encouragement to the next generation of athletes to work hard, overcome challenges, and pursue their dreams.   \n  \n🎙️ Host: Manisha Neupane\n🎧 Guest: Susma chaudhary\n📍 Thinking Beyond\n\nThinking Beyond \nConversations that make you question the Status Quo. \n\nFollow Susma Chaudhary:\nhttps://www.instagram.com/susm_a3958?obrf=aTkzcGh3am1mOW5m\n\n\n   Chapters:\n\n00:00 Intro\n03:57 Who is susma chaudhary ?\n04:40 Can You Take Me Back to What Happened in Your Game?\n09:25 Does Winning or Losing Matter When You Fight? Is It About Confidence or Lack of Confidence?\n11:00 Example of a Fight When You Were Low in Confidence\n12:00 How Do You Deal With Those Fights?\n13:25 Which Thoughts Come First: Confidence or Fear?\n14:15 Do You Do Self-Talk?\n15:07 Do You Like to Play Defensive or Offensive\n15:57 How Did You Decide to Go to Thailand?\n19:04 Why Was Thailand the Worst Experience?\n20:16 Why Didn’t They Let You Fight?\n23:20 Weren’t You Intimidated When Fighting Heavyweights?\n25:20 What Difference Do You See Between Nepal and Cambodia?\n27:50 What Did They Offer You\n36:12 Mindset When Playing at the National vs. International Level\n41:26 Do Athletes Need to Have Ego? What Do You Think?\n44:30 Does Shouting and Hooting Affect Anything?\n46:30 Mindset vs. Skill: What Matters More to Win?\n48:25 What Intimidates You When You Look at Your Opponent\n49:40 How Do You Motivate Yourself During That Situation?\n50:10 What Is Your Biggest Fear?\n51:56 What Gives You More Pressure: Your Sacrifice or Your Opponent?\n54:42 What Is Your Biggest Sacrifice in Life?\n57:40 What Was the Turning Point That Made You Leave Your Comfort Zone?+\n01:02:34 What Would You Like to Tell the Younger Generation?\n01:06:32 What Does Combat Sport Teach You?\n01:07:28 What Would You Have Done Differently If You Could Go Back to Y",
+      "transcriptChars": 2479,
+      "summary": "Susma Chaudhary discusses her Kun Khmer championship, the pressures and challenges of competition, and lessons from combat sports.",
+      "primaryTopic": "Susma Chaudhary’s Kun Khmer championship and competitive experience",
+      "updatedAt": "2026-11-30T11:31:01.256Z",
+      "tags": [
+        {
+          "name": "Susma Chaudhary",
+          "slug": "susma-chaudhary",
+          "type": "entity",
+          "relevanceScore": 100,
+          "evidence": "",
+          "reason": "The episode features her as its named guest and central subject.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Kun Khmer",
+          "slug": "kun-khmer",
+          "type": "industry",
+          "relevanceScore": 98,
+          "evidence": "",
+          "reason": "Her gold-medal win at the Kun Khmer World Championship anchors the episode.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Combat sports",
+          "slug": "combat-sports",
+          "type": "industry",
+          "relevanceScore": 90,
+          "evidence": "",
+          "reason": "Chapters discuss fights, opponents, and what combat sport teaches.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Competition pressure",
+          "slug": "competition-pressure",
+          "type": "problem",
+          "relevanceScore": 86,
+          "evidence": "",
+          "reason": "The title names pressure, and chapters explore pressure during fights.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Failure",
+          "slug": "failure",
+          "type": "concept",
+          "relevanceScore": 78,
+          "evidence": "",
+          "reason": "Failure is explicitly named in the episode title.",
+          "decision": "existing",
+          "status": "approved",
+          "source": "title-description"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Confidence",
+          "reason": "Discussed in chapter questions but less central than competition and pressure."
+        },
+        {
+          "name": "Thailand",
+          "reason": "Mentioned in chapter questions without enough context to establish a central topic."
+        },
+        {
+          "name": "Future",
+          "reason": "Named in the title but not specific enough to support a distinct episode tag."
+        },
+        {
+          "name": "Challenges",
+          "reason": "Broad and overlapping with the more specific competition-pressure tag."
+        }
+      ],
+      "warnings": [],
       "lastAttempt": {
-        "at": "2026-11-26T10:49:27.587Z",
-        "reason": "ai-unavailable"
+        "at": "2026-11-30T11:31:01.256Z",
+        "reason": "ok"
       },
-      "warnings": [
-        "The AI response was not valid JSON. Re-run the request or paste a corrected response — nothing was stored.",
-        "The AI response produced no valid tags — will retry next cron.",
-        "AI unavailable this run (AI HTTP 400: {\"success\":false,\"error\":{\"message\":\"The model exhausted its output token limit before producing an answer. Increase the token limit or reduce reasoning effort.\",\"code\":\"output_token_limit_exceeded\",\") — will retry next cron."
-      ]
+      "transcriptSource": "metadata"
     },
     "ep-7-655da0": {
       "episodeId": "ep-7-655da0",
@@ -3417,7 +3532,7 @@
     "yt-WkQEfcUVsTA": {
       "episodeId": "yt-WkQEfcUVsTA",
       "lastAttempt": {
-        "at": "2026-11-29T10:20:16.373Z",
+        "at": "2026-11-30T11:32:44.123Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -3428,7 +3543,7 @@
     "yt-o2FiUUQqoK0": {
       "episodeId": "yt-o2FiUUQqoK0",
       "lastAttempt": {
-        "at": "2026-11-29T10:18:33.590Z",
+        "at": "2026-11-30T11:33:35.558Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -3836,7 +3951,7 @@
     "yt-Q8ODtJ3smzU": {
       "episodeId": "yt-Q8ODtJ3smzU",
       "lastAttempt": {
-        "at": "2026-11-29T10:19:25.003Z",
+        "at": "2026-11-30T11:31:52.680Z",
         "reason": "validation-empty"
       },
       "warnings": [
