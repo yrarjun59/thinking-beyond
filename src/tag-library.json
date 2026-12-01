@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T11:33:42.146Z",
+  "generatedAt": "2026-12-01T19:14:10.479Z",
   "canonicalTags": [
     {
       "name": "Sanjib Subba",
@@ -35,7 +35,7 @@
       "aliases": [],
       "type": "technology",
       "description": "",
-      "usageCount": 2,
+      "usageCount": 3,
       "status": "approved"
     },
     {
@@ -1672,6 +1672,24 @@
       "slug": "competition-pressure",
       "aliases": [],
       "type": "problem",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Ujjwal Roy",
+      "slug": "ujjwal-roy",
+      "aliases": [],
+      "type": "entity",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "AI Economy",
+      "slug": "ai-economy",
+      "aliases": [],
+      "type": "industry",
       "description": "",
       "usageCount": 1,
       "status": "approved"
@@ -3532,7 +3550,7 @@
     "yt-WkQEfcUVsTA": {
       "episodeId": "yt-WkQEfcUVsTA",
       "lastAttempt": {
-        "at": "2026-11-30T11:32:44.123Z",
+        "at": "2026-12-01T19:14:03.726Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -3543,7 +3561,7 @@
     "yt-o2FiUUQqoK0": {
       "episodeId": "yt-o2FiUUQqoK0",
       "lastAttempt": {
-        "at": "2026-11-30T11:33:35.558Z",
+        "at": "2026-12-01T19:12:19.894Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -3951,7 +3969,7 @@
     "yt-Q8ODtJ3smzU": {
       "episodeId": "yt-Q8ODtJ3smzU",
       "lastAttempt": {
-        "at": "2026-11-30T11:31:52.680Z",
+        "at": "2026-12-01T19:13:11.818Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -6054,6 +6072,93 @@
       "warnings": [],
       "lastAttempt": {
         "at": "2026-11-24T12:26:09.912Z",
+        "reason": "ok"
+      },
+      "transcriptSource": "metadata"
+    },
+    "yt-u5k93xIftMs": {
+      "episodeId": "yt-u5k93xIftMs",
+      "title": "AI Economy : Nepal's Last Chance | Ujjwal Roy-AI Expert | AI Revolution of Nepal | S1-Ep18 |",
+      "guest": "",
+      "transcript": "(No captions are available for this video. Do NOT invent topics and do not rely on assumptions about the guest. Derive tags strictly by dissecting the episode title and description below: extract the guest name, the core topic words, and important subjects actually named there. Only include a tag when it is explicitly named or unambiguously central in those sources. Never assign two tags that repeat the same idea — each tag must be a distinct subject.)\n\nEpisode description:\nIn this episode of Thinking Beyond Podcast, we sit down with Ujjwal Roy, Founder of ScaleBuild AI, former technology professional at Meta and Intel, and Founding President of the World AI Alliance. With over a decade of experience in AI engineering and technology, Ujjwal shares his journey, insights into the rapidly evolving AI industry, and his vision for the future of artificial intelligence.\n\n\n🎙️ Host: Manisha Neupane\n🎧 Guest:Ujjwal Roy\n📍 Thinking Beyond\n\nThinking Beyond \nConversations that make you question the Status Quo. \n\nFollow ujjwal Roy:\nhttps://www.instagram.com/ujjwalroyx?hvrq=MWp3NnhuazA3cWE3OQ==\n\n\nChapters:\n\n00:00 Intro\n03:19 Building Skills build AI \n06:30 The Initial Days of His Journey\n09:10 Was COVID-19 a Turning Point?\n09:25 Do You Need Money to Start Something?\n10:32 What Is Your Third Product?\n13:31 Contribution to Nepal's 30-Year AI Roadmap\n16:12 Top 5 Priorities of the 30-Year AI Roadmap\n24:25 What Happened Between Meta and the Nepal Government?\n27:14 Was the Gen Z Revolution Made Up?\n31:01 Why Do Citizens Keep Getting Fooled?\n31:54 Why Do South Asians Treat Political Leaders Like Gods?\n33:05 Nepal's Education vs Foreign Education\n34:56 Current Status of the 30-Year Plan\n36:36 Why Couldn't the Great Prachanda Plan Be Executed?\n41:26 How Long Will It Take to Fill Nepal's IT Policy Gap?\n50:14 How Can Nepal Build a $100 Billion Economy Through AI?\n57:32 What Can the Government Do Right Now?\n01:13:30 Why Is Nepal Not Benefiting from AI?\n01:17:30 Nepal's Global Ranking in AI Adoption\n01:18:39 Is Banning AI in Schools and Colleges the Solution?\n01:21:30 AI Developments That Could Change the Next 5 Years\n01:23:54 Is AI Really Dangerous?\n01:32:10 What Can AI Never Replace?\n01:33:30 Will AI Develop Human-Like Cognitive Abilities?\n01:34:26 Understanding the Global AI Economy\n01:37:25 What Can AI Bring to Nepali Youths and Founders?\n01:40:00 How Can Class 12 Graduates Make Money Using AI?\n01:44:25 How Should Nepal Regulate Its IT and AI Industry?\n01:5",
+      "transcriptChars": 2479,
+      "summary": "Ujjwal Roy discusses Nepal’s AI economy, national AI strategy, industry regulation, and AI’s opportunities and risks.",
+      "primaryTopic": "Artificial intelligence in Nepal",
+      "updatedAt": "2026-12-01T19:11:28.121Z",
+      "tags": [
+        {
+          "name": "Ujjwal Roy",
+          "slug": "ujjwal-roy",
+          "type": "entity",
+          "relevanceScore": 100,
+          "evidence": "",
+          "reason": "The episode identifies Roy as its guest and centers on his insights.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence",
+          "type": "technology",
+          "relevanceScore": 100,
+          "evidence": "",
+          "reason": "AI is central to the title and nearly every major discussion topic.",
+          "decision": "existing",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "AI Economy",
+          "slug": "ai-economy",
+          "type": "industry",
+          "relevanceScore": 96,
+          "evidence": "",
+          "reason": "The title and chapters focus on the global and Nepali AI economy.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Meta",
+          "reason": "Named as past employment, but not a central episode subject."
+        },
+        {
+          "name": "Intel",
+          "reason": "Named as past employment, but not a central episode subject."
+        },
+        {
+          "name": "World AI Alliance",
+          "reason": "Named as an affiliation, without a substantive discussion indicated."
+        },
+        {
+          "name": "Gen Z Revolution",
+          "reason": "Appears in a chapter question, but is not clearly a central subject."
+        },
+        {
+          "name": "AI and Jobs",
+          "reason": "The metadata does not explicitly establish jobs as a major discussion topic."
+        },
+        {
+          "name": "Nepal's AI Roadmap",
+          "reason": "Repetitive — overlaps \"AI Economy\"; the more precise label was kept."
+        },
+        {
+          "name": "AI Regulation",
+          "reason": "Repetitive — overlaps \"AI Economy\"; the more precise label was kept."
+        },
+        {
+          "name": "AI Adoption in Nepal",
+          "reason": "Repetitive — overlaps \"AI Economy\"; the more precise label was kept."
+        }
+      ],
+      "warnings": [
+        "Only 3 meaningful subjects found — returning fewer tags rather than inventing more."
+      ],
+      "lastAttempt": {
+        "at": "2026-12-01T19:11:28.121Z",
         "reason": "ok"
       },
       "transcriptSource": "metadata"
