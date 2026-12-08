@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T11:31:55.909Z",
+  "generatedAt": "2026-12-08T13:12:28.880Z",
   "canonicalTags": [
     {
       "name": "Sanjib Subba",
@@ -35,7 +35,7 @@
       "aliases": [],
       "type": "technology",
       "description": "",
-      "usageCount": 3,
+      "usageCount": 4,
       "status": "approved"
     },
     {
@@ -1690,6 +1690,51 @@
       "slug": "ai-economy",
       "aliases": [],
       "type": "industry",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Bishworaj Paudel",
+      "slug": "bishworaj-paudel",
+      "aliases": [],
+      "type": "entity",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Workflow Automation",
+      "slug": "workflow-automation",
+      "aliases": [],
+      "type": "concept",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Online Monetization",
+      "slug": "online-monetization",
+      "aliases": [],
+      "type": "concept",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Prompt Engineering",
+      "slug": "prompt-engineering",
+      "aliases": [],
+      "type": "concept",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Claude",
+      "slug": "claude",
+      "aliases": [],
+      "type": "technology",
       "description": "",
       "usageCount": 1,
       "status": "approved"
@@ -3550,7 +3595,7 @@
     "yt-WkQEfcUVsTA": {
       "episodeId": "yt-WkQEfcUVsTA",
       "lastAttempt": {
-        "at": "2026-12-07T11:31:46.371Z",
+        "at": "2026-12-08T13:12:22.086Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -3561,7 +3606,7 @@
     "yt-o2FiUUQqoK0": {
       "episodeId": "yt-o2FiUUQqoK0",
       "lastAttempt": {
-        "at": "2026-12-07T11:30:03.474Z",
+        "at": "2026-12-08T13:10:38.438Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -3969,7 +4014,7 @@
     "yt-Q8ODtJ3smzU": {
       "episodeId": "yt-Q8ODtJ3smzU",
       "lastAttempt": {
-        "at": "2026-12-07T11:30:54.934Z",
+        "at": "2026-12-08T13:11:30.240Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -6159,6 +6204,112 @@
       ],
       "lastAttempt": {
         "at": "2026-12-01T19:11:28.121Z",
+        "reason": "ok"
+      },
+      "transcriptSource": "metadata"
+    },
+    "yt-Kk8mzmkvR14": {
+      "episodeId": "yt-Kk8mzmkvR14",
+      "title": "AI Monetization & Automation—Full class |Students|Practical Framework| Bishworaj Paudel |S1- Ep 19|",
+      "guest": "Bishworaj Paudel",
+      "transcript": "(No captions are available for this video. Do NOT invent topics and do not rely on assumptions about the guest. Derive tags strictly by dissecting the episode title and description below: extract the guest name, the core topic words, and important subjects actually named there. Only include a tag when it is explicitly named or unambiguously central in those sources. Never assign two tags that repeat the same idea — each tag must be a distinct subject.)\n\nEpisode description:\nIn this conversation, tech educator and AI trainer Bishworaj Poudel breaks down the real-world power of artificial intelligence, workflow automation, and online monetization.\n As the founder of Technology Channel and a recognized Docker Captain, he shares practical frameworks on mastering prompting, building systems and websites from scratch, leveraging tools like Claude and N8N, and 10X-ing business productivity.\n\nWhether you are a creator, student, or entrepreneur looking to turn modern tech into career opportunities, this episode is packed with actionable insights you can apply right away.\n\n\n🎙️ Host: Manisha Neupane\n🎧 Guest:Bishworaj poudel  \n📍 Thinking Beyond\n\nThinking Beyond \nConversations that make you question the Status Quo. \n\nFollow Bishworaj poudel:\nhttps://www.facebook.com/share/1MJ8hukSUB/?mibextid=wwXIfr\n\nChapters :-\n00:00 Intro\n01:51 Video Landing\n02:58 Understanding AI Monetisation\n03:17 Building a Coffee Shop System\n04:42 Creating a Website for a Coffee Shop\n08:13 RACE Master Prompting Technique\n09:05 Creating a Logo for a Coffee Shop\n12:59 Creating a Facebook Post for Lucy Coffee House\n15:11 Website Making Process\n16:46 Free Version vs Paid Version of AI\n20:53 Can AI-Made Websites Crash?\n27:07 Adding Instagram and Facebook Links\n29:24 What Is GitHub?\n33:13 QR of a Website\n36:18 21 Ways of Earning Course Theme\n39:28 How Can Podcasters Use AI?\n40:30 Animating Photos Using Google Flow\n42:01 Basic Price of Tokens: How Much?\n45:51 Practical Framework of 21 Ways of Earning Course\n48:11 How Has AI Affected Your Work Before and After?\n48:54 Using AI to Boost Productivity\n49:06 Framework to 10x Your Business\n50:31 Using N8N in Education Consultancy to Automate Workflow\n51:31 Best AI Tools for Content Creators\n54:50 What Is AI?\n55:13 Other AI Tools for Business\n57:53 Automating Inboxes\n01:05:02 How to Use Different Tools in Claude\n01:11:20 Give Your Background in Brief\n01:11:21 Let’s Talk About the Application You’ve Made\n01:13:17 How Many People Have You",
+      "transcriptChars": 2479,
+      "summary": "Bishworaj Paudel demonstrates AI monetization, prompting, and workflow automation through practical tools and business examples.",
+      "primaryTopic": "AI monetization and automation",
+      "updatedAt": "2026-12-08T13:09:46.592Z",
+      "tags": [
+        {
+          "name": "Bishworaj Paudel",
+          "slug": "bishworaj-paudel",
+          "type": "entity",
+          "relevanceScore": 100,
+          "evidence": "",
+          "reason": "Named guest and central instructor in the episode.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence",
+          "type": "technology",
+          "relevanceScore": 100,
+          "evidence": "",
+          "reason": "AI is the episode’s central subject and appears throughout the description and chapters.",
+          "decision": "existing",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Workflow Automation",
+          "slug": "workflow-automation",
+          "type": "concept",
+          "relevanceScore": 96,
+          "evidence": "",
+          "reason": "The episode covers automating workflows, inboxes, and education consultancy processes.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Online Monetization",
+          "slug": "online-monetization",
+          "type": "concept",
+          "relevanceScore": 94,
+          "evidence": "",
+          "reason": "AI monetization and ways of earning are explicitly named episode topics.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Prompt Engineering",
+          "slug": "prompt-engineering",
+          "type": "concept",
+          "relevanceScore": 88,
+          "evidence": "",
+          "reason": "The description and chapter list explicitly discuss mastering prompting and a prompting technique.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "type": "technology",
+          "relevanceScore": 80,
+          "evidence": "",
+          "reason": "The episode explicitly covers using Claude and its tools.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Docker",
+          "reason": "Named as the guest’s credential, but not presented as an episode subject."
+        },
+        {
+          "name": "N8N",
+          "reason": "Mentioned as one workflow tool, but less central than the broader automation topic."
+        },
+        {
+          "name": "Coffee Shop Systems",
+          "reason": "Used as a practical example rather than a distinct central subject."
+        },
+        {
+          "name": "Productivity",
+          "reason": "Discussed as an outcome of AI use, not a distinct episode focus."
+        },
+        {
+          "name": "Content Creation",
+          "reason": "Appears as an application of AI tools, not a strong central topic."
+        }
+      ],
+      "warnings": [],
+      "lastAttempt": {
+        "at": "2026-12-08T13:09:46.593Z",
         "reason": "ok"
       },
       "transcriptSource": "metadata"
