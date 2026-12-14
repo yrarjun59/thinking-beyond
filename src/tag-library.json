@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T15:57:47.838Z",
+  "generatedAt": "2026-12-14T17:22:14.569Z",
   "canonicalTags": [
     {
       "name": "Sanjib Subba",
@@ -1735,6 +1735,42 @@
       "slug": "claude",
       "aliases": [],
       "type": "technology",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Rishi Dhamala",
+      "slug": "rishi-dhamala",
+      "aliases": [],
+      "type": "entity",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Journalism",
+      "slug": "journalism",
+      "aliases": [],
+      "type": "industry",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Imprisonment",
+      "slug": "imprisonment",
+      "aliases": [],
+      "type": "topic",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Dhading to Kathmandu",
+      "slug": "dhading-to-kathmandu",
+      "aliases": [],
+      "type": "topic",
       "description": "",
       "usageCount": 1,
       "status": "approved"
@@ -3595,7 +3631,7 @@
     "yt-WkQEfcUVsTA": {
       "episodeId": "yt-WkQEfcUVsTA",
       "lastAttempt": {
-        "at": "2026-12-13T15:57:38.265Z",
+        "at": "2026-12-14T17:21:16.132Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -3606,7 +3642,7 @@
     "yt-o2FiUUQqoK0": {
       "episodeId": "yt-o2FiUUQqoK0",
       "lastAttempt": {
-        "at": "2026-12-13T15:55:55.234Z",
+        "at": "2026-12-14T17:22:07.854Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -4014,7 +4050,7 @@
     "yt-Q8ODtJ3smzU": {
       "episodeId": "yt-Q8ODtJ3smzU",
       "lastAttempt": {
-        "at": "2026-12-13T15:56:46.854Z",
+        "at": "2026-12-14T17:20:24.406Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -6310,6 +6346,86 @@
       "warnings": [],
       "lastAttempt": {
         "at": "2026-12-08T13:09:46.593Z",
+        "reason": "ok"
+      },
+      "transcriptSource": "metadata"
+    },
+    "yt-ndbe1CrYa20": {
+      "episodeId": "yt-ndbe1CrYa20",
+      "title": "The Untold Reality of Nepal's Politics, People & Power | Rishi Dhamala | S1-Ep20|",
+      "guest": "",
+      "transcript": "(No captions are available for this video. Do NOT invent topics and do not rely on assumptions about the guest. Derive tags strictly by dissecting the episode title and description below: extract the guest name, the core topic words, and important subjects actually named there. Only include a tag when it is explicitly named or unambiguously central in those sources. Never assign two tags that repeat the same idea — each tag must be a distinct subject.)\n\nEpisode description:\nIn this episode of Thinking Beyond Podcast, Rishi Dhamala opens up about his childhood, his relationship with his father, his journey from Dhading to Kathmandu, his experience in prison, his interactions with influential political leaders, and his journey through journalism and politics.\n\nWhat shaped his personality? Why did he stay away from politics despite having connections with powerful leaders? And what keeps him moving forward after decades in the media industry?\n\n\n🎙️ Host: Manisha Neupane\n🎧 Guest:Rishi Dhamala\n📍 Thinking Beyond\n\nThinking Beyond \nConversations that make you question the Status Quo. \n\nFollow Rishi Dhamala:\nhttps://www.facebook.com/share/1MfNHtSqtx/?mibextid=wwXIfr\n\n\n\nChapters:\n\n\n01:51 – Podcast Begins\n04:57 – What Made You Fearless?\n06:41 – Going Against Your Father: How Did You Manage Relationships at Home?\n09:23 – How Did You Arrive in Kathmandu? Your Journey\n16:14 – What Did You Feel When the Police Arrested You?\n17:43 – Your Journey After the Speech for Democracy\n23:04 – Why Did the Police Keep You in Custody for 66 Days?\n26:51 – Why Did You Talk with Ranvir Sena?\n28:18 – How Did You Feel When You Got Arrested?\n30:52 – How Did You Spend Your Days in Prison?\n32:23 – Why Did You Receive Only 655 Votes in the Election?\n39:32 – Why Didn't You Join Politics Despite Having Connections with Top Politicians?\n41:32 – Why Did People Vote for RSP Instead of You?\n42:57 – Where Do You See Yourself in the Next 5 Years?\n43:17 – What Do You See in These Two Pictures?\n46:46 – Has Your Core Changed, or Are You Still the Same?\n47:55 – What Is Your Fuel? What Keeps You Going?\n49:22 – What Will Be Different When We Meet Again After 2 Years?\n49:45 – The Hardest and Most Difficult Moment of Your Life\n51:54 – End\n\n\n\nConnect with us:\n🎙️ Thinking Beyond: \nConversations about mindset, growth &amp; real-life experiences.\n\n📩 For business enquiries: \n[manishaneupane398@gmail.com]\n\n\n\nChannels:\nWebsite: https://thethinkingbeyond.com\n\nYouTube: https://youtube.com/@Ma",
+      "transcriptChars": 2479,
+      "summary": "Rishi Dhamala discusses his personal journey, imprisonment, journalism, and connections to Nepal’s politics.",
+      "primaryTopic": "Rishi Dhamala’s journey through journalism and politics",
+      "updatedAt": "2026-12-14T17:19:32.710Z",
+      "tags": [
+        {
+          "name": "Rishi Dhamala",
+          "slug": "rishi-dhamala",
+          "type": "entity",
+          "relevanceScore": 100,
+          "evidence": "",
+          "reason": "Named guest and central subject of the episode.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Journalism",
+          "slug": "journalism",
+          "type": "industry",
+          "relevanceScore": 90,
+          "evidence": "",
+          "reason": "The description explicitly identifies his journey through journalism.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Imprisonment",
+          "slug": "imprisonment",
+          "type": "topic",
+          "relevanceScore": 87,
+          "evidence": "",
+          "reason": "The description and chapters discuss his arrest and time in prison.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Dhading to Kathmandu",
+          "slug": "dhading-to-kathmandu",
+          "type": "topic",
+          "relevanceScore": 77,
+          "evidence": "",
+          "reason": "His journey from Dhading to Kathmandu is explicitly described.",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Childhood",
+          "reason": "Mentioned, but not sufficiently central as a distinct episode topic."
+        },
+        {
+          "name": "Father-son relationship",
+          "reason": "Mentioned as a discussion point, but secondary to the episode’s central subjects."
+        },
+        {
+          "name": "Ranvir Sena",
+          "reason": "Named only in a chapter question and not established as a central subject."
+        },
+        {
+          "name": "Nepalese politics",
+          "reason": "Generic tag — channel-level geo provides no episode distinction."
+        }
+      ],
+      "warnings": [],
+      "lastAttempt": {
+        "at": "2026-12-14T17:19:32.710Z",
         "reason": "ok"
       },
       "transcriptSource": "metadata"
