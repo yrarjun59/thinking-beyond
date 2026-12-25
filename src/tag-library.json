@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T08:49:30.595Z",
+  "generatedAt": "2026-12-25T09:00:46.405Z",
   "canonicalTags": [
     {
       "name": "Sanjib Subba",
@@ -1771,6 +1771,51 @@
       "slug": "dhading-to-kathmandu",
       "aliases": [],
       "type": "topic",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Arthur Gunn",
+      "slug": "arthur-gunn",
+      "aliases": [],
+      "type": "entity",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "American Idol",
+      "slug": "american-idol",
+      "aliases": [],
+      "type": "topic",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "musical journey",
+      "slug": "musical-journey",
+      "aliases": [],
+      "type": "topic",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "identity",
+      "slug": "identity",
+      "aliases": [],
+      "type": "concept",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "persistence",
+      "slug": "persistence",
+      "aliases": [],
+      "type": "concept",
       "description": "",
       "usageCount": 1,
       "status": "approved"
@@ -3631,7 +3676,7 @@
     "yt-WkQEfcUVsTA": {
       "episodeId": "yt-WkQEfcUVsTA",
       "lastAttempt": {
-        "at": "2026-12-24T08:49:21.133Z",
+        "at": "2026-12-25T09:00:39.639Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -3642,7 +3687,7 @@
     "yt-o2FiUUQqoK0": {
       "episodeId": "yt-o2FiUUQqoK0",
       "lastAttempt": {
-        "at": "2026-12-24T08:47:38.290Z",
+        "at": "2026-12-25T08:58:56.301Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -4050,7 +4095,7 @@
     "yt-Q8ODtJ3smzU": {
       "episodeId": "yt-Q8ODtJ3smzU",
       "lastAttempt": {
-        "at": "2026-12-24T08:48:29.722Z",
+        "at": "2026-12-25T08:59:47.947Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -6432,13 +6477,90 @@
     },
     "yt-ZsbqqKzXwj0": {
       "episodeId": "yt-ZsbqqKzXwj0",
+      "title": "Why I Walked Away From American Idol - Untold Stories, Regrets & Success | Arthur Gunn | S-2 E-1 |",
+      "guest": "",
+      "transcript": "(No captions are available for this video. Do NOT invent topics and do not rely on assumptions about the guest. Derive tags strictly by dissecting the episode title and description below: extract the guest name, the core topic words, and important subjects actually named there. Only include a tag when it is explicitly named or unambiguously central in those sources. Never assign two tags that repeat the same idea — each tag must be a distinct subject.)\n\nEpisode description:\nFrom the streets of Kathmandu to the international stage of American Idol, Arthur Gunn (Dibesh Pokharel) has built a journey that goes beyond music. His story is not just about talent or fame; it is about passion, persistence, identity, and the courage to follow a different path.\n\nIn this episode of Thinking Beyond Podcast, we explore Arthur Gunn's musical journey, his experiences in the international music industry, the challenges behind recognition, and the mindset that keeps an artist moving forward.\n\nWe go beyond the spotlight to understand the person behind the voice, his connection to Nepal, his artistic identity, and his perspective on music, creativity, and life.\n \n\nHost: Manisha Neupane\n🎧 Guest:Arthur Gun\n📍 Thinking Beyond\n\nThinking Beyond \nConversations that make you question the Status Quo. \n\nFollow arthurGunn:\nhttps://www.instagram.com/arthur_gunn/\n\n\n02:25 – Who Was Arthur Gunn Before American Idol?\n04:31 – What Was Your First Experience Travelling to the USA?\n07:13 – How Did You Manage Your Finances While Travelling and Singing Solo?\n08:28 – Did Travelling Inspire You to Sing in English?\n09:03 – What Was Life Like at 16–17 Years Old?\n09:27 – How Did Dibesh Become Arthur Gunn?\n10:39 – Managing Two Countries and Two Languages\n11:56 – How Did the Idea of Auditioning for American Idol Come About?\n12:54 – What Did Your Parents Say About Your Musical Journey?\n14:57 – Your First Step on the American Idol Stage\n16:42 – What Do You Feel When You Sing?\n17:13 – Your Experience on American Idol Season 19\n19:19 – Where Does Your Calm and Authentic Nature Come From?\n20:17 – How Did It Feel When Big Artists Praised You?\n21:19 – Why Did You Leave American Idol Season 19?\n24:04 – Do You Regret Leaving the Show?\n24:39 – Were You Dissatisfied With Coming Second in Season 18?\n25:57 – How Did It Feel to Return to Nepal as Arthur Gunn?\n28:45 – Becoming an Ambassador for Nepal Tourism\n29:59 – What Did You Sacrifice to Become Who You Are Today?\n31:09 – Talent, Stubbornness o",
+      "transcriptChars": 2479,
+      "summary": "Arthur Gunn reflects on his journey from Kathmandu to American Idol, discussing identity, persistence, and the courage to walk away from fame.",
+      "primaryTopic": "Arthur Gunn's musical journey and decision to leave American Idol",
+      "updatedAt": "2026-12-25T08:58:04.544Z",
+      "tags": [
+        {
+          "name": "Arthur Gunn",
+          "slug": "arthur-gunn",
+          "type": "entity",
+          "relevanceScore": 95,
+          "evidence": "",
+          "reason": "Named guest and central subject of the episode",
+          "decision": "existing",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "American Idol",
+          "slug": "american-idol",
+          "type": "topic",
+          "relevanceScore": 90,
+          "evidence": "",
+          "reason": "Central competition show discussed throughout episode",
+          "decision": "existing",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "musical journey",
+          "slug": "musical-journey",
+          "type": "topic",
+          "relevanceScore": 85,
+          "evidence": "",
+          "reason": "Core topic of Arthur Gunn's career path discussed",
+          "decision": "existing",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "identity",
+          "slug": "identity",
+          "type": "concept",
+          "relevanceScore": 80,
+          "evidence": "",
+          "reason": "Key theme of artistic and personal identity explored",
+          "decision": "existing",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "persistence",
+          "slug": "persistence",
+          "type": "concept",
+          "relevanceScore": 78,
+          "evidence": "",
+          "reason": "Recurring theme in Arthur Gunn's career narrative",
+          "decision": "existing",
+          "status": "approved",
+          "source": "title-description"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Kathmandu",
+          "reason": "Location mentioned but not central enough for a dedicated tag"
+        },
+        {
+          "name": "talent",
+          "reason": "Repeated concept covered under 'musical journey' and 'persistence'"
+        },
+        {
+          "name": "fame",
+          "reason": "Subsumed by 'American Idol' and 'identity' tags"
+        }
+      ],
+      "warnings": [],
       "lastAttempt": {
-        "at": "2026-12-22T08:48:38.809Z",
-        "reason": "ai-unavailable"
+        "at": "2026-12-25T08:58:04.544Z",
+        "reason": "ok"
       },
-      "warnings": [
-        "AI unavailable this run (AI HTTP 400: {\"success\":false,\"error\":{\"message\":\"Invalid model or alias: \\\"openai/gpt-6-luna:classic\\\". Must be a valid model name or alias.\",\"code\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-22T08:48:37.416Z\"},\"status\":) — will retry next cron."
-      ]
+      "transcriptSource": "metadata"
     }
   }
 }
