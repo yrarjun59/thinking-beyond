@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T09:00:46.405Z",
+  "generatedAt": "2026-12-26T08:39:44.845Z",
   "canonicalTags": [
     {
       "name": "Sanjib Subba",
@@ -179,7 +179,7 @@
       "aliases": [],
       "type": "entity",
       "description": "",
-      "usageCount": 1,
+      "usageCount": 2,
       "status": "approved"
     },
     {
@@ -1816,6 +1816,33 @@
       "slug": "persistence",
       "aliases": [],
       "type": "concept",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "AI-powered business",
+      "slug": "ai-powered-business",
+      "aliases": [],
+      "type": "topic",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Golden Tech",
+      "slug": "golden-tech",
+      "aliases": [],
+      "type": "entity",
+      "description": "",
+      "usageCount": 1,
+      "status": "approved"
+    },
+    {
+      "name": "Scalable systems",
+      "slug": "scalable-systems",
+      "aliases": [],
+      "type": "topic",
       "description": "",
       "usageCount": 1,
       "status": "approved"
@@ -3676,7 +3703,7 @@
     "yt-WkQEfcUVsTA": {
       "episodeId": "yt-WkQEfcUVsTA",
       "lastAttempt": {
-        "at": "2026-12-25T09:00:39.639Z",
+        "at": "2026-12-26T08:38:46.440Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -3687,7 +3714,7 @@
     "yt-o2FiUUQqoK0": {
       "episodeId": "yt-o2FiUUQqoK0",
       "lastAttempt": {
-        "at": "2026-12-25T08:58:56.301Z",
+        "at": "2026-12-26T08:39:38.167Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -4095,7 +4122,7 @@
     "yt-Q8ODtJ3smzU": {
       "episodeId": "yt-Q8ODtJ3smzU",
       "lastAttempt": {
-        "at": "2026-12-25T08:59:47.947Z",
+        "at": "2026-12-26T08:37:54.728Z",
         "reason": "validation-empty"
       },
       "warnings": [
@@ -6558,6 +6585,94 @@
       "warnings": [],
       "lastAttempt": {
         "at": "2026-12-25T08:58:04.544Z",
+        "reason": "ok"
+      },
+      "transcriptSource": "metadata"
+    },
+    "yt-eyy1mQMt-k4": {
+      "episodeId": "yt-eyy1mQMt-k4",
+      "title": "How to Build an AI-Powered Business in 2027 - Advance Level Class | Practical Framework | S2 Ep-2 |",
+      "guest": "",
+      "transcript": "(No captions are available for this video. Do NOT invent topics and do not rely on assumptions about the guest. Derive tags strictly by dissecting the episode title and description below: extract the guest name, the core topic words, and important subjects actually named there. Only include a tag when it is explicitly named or unambiguously central in those sources. Never assign two tags that repeat the same idea — each tag must be a distinct subject.)\n\nEpisode description:\nIn this episode of Thinking Beyond Podcast, we sat down with Saurav Dhakal, CEO of Golden Tech, shares practical insights on AI, automation, business growth, emerging technologies, and the future of work.\n\nFrom AI tools and business automation to building scalable systems and Nepal’s technology potential, this conversation explores how to think beyond traditional business models and embrace the future.\n\n\n🎙️ Host: Manisha Neupane\n🎧 Guest:Saurav Dhakal\n📍 Thinking Beyond\n\nThinking Beyond \nConversations that make you question the Status Quo. \n\nFind all the links in this website: \n\nhttps://futurewithsaurav.com/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio\n\n\nHave any questions or inquiries?\n Please reach out to Saurav Dhakal:\n\nInstagram: https://www.instagram.com/future_with_saurav?evlk=MWVidWtna2UxaW9leA==\nFacebook: https://www.facebook.com/share/1NRuEjb6Mj/\nTiktok: https://vm.tiktok.com/ZS92FPuWVbCJ4-dIFPy/\nYoutube: https://youtube.com/@futurewithsaurav\n\n\n\n\n\n\n\n\n\n\nChapters :\n\n00:00 introduction \n02:35 Why Do You Deserve to Be in That Chair?\n03:41 Numerical Examples: Before and After Using AI\n08:28 How Can We Maximize the Use of AI?\n12:27 How to Grow a Delivery Company to 100K in One Year\n17:27 The Most Important Thing to Remember When Prompting\n19:23 Who Should Buy Credits?\n24:42 Why Do We Use Plugins?\n29:09 Adding Shopify Plugins\n33:58 When Should You Use Skills?\n35:27 Best AI Skills for Nepal\n37:32 Using an SEO Audit Plugin\n39:44 How Much Should You Spend on AI?\n46:10 How Realistic Are AI Audit Reports?\n48:00 Best Websites for Designing Websites\n52:46 The Most Important Prompt for Website Creation\n56:17 AI in Motion Graphics\n58:07 What Is a Product Mockup?\n1:00:06 Why Use Hugging Face?\n1:01:24 What Would You Miss Without Hugging Face?\n1:01:48 Practically Making Music with AI\n1:04:00 What Is Fathom Used For?\n1:08:16 Which AI Tools Are People Using the Most?\n1:09:18 Will Physical Jobs Become More Valuable in the Future?\n1:11:56 Does Purchasing Power",
+      "transcriptChars": 2479,
+      "summary": "Saurav Dhakal, CEO of Golden Tech, shares a practical framework for building AI-powered businesses, covering automation, scalable systems, and Nepal's technology potential.",
+      "primaryTopic": "AI-powered business framework",
+      "updatedAt": "2026-12-26T08:37:02.950Z",
+      "tags": [
+        {
+          "name": "AI-powered business",
+          "slug": "ai-powered-business",
+          "type": "topic",
+          "relevanceScore": 95,
+          "evidence": "",
+          "reason": "Core subject: building AI-powered businesses in 2027",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Saurav Dhakal",
+          "slug": "saurav-dhakal",
+          "type": "entity",
+          "relevanceScore": 90,
+          "evidence": "",
+          "reason": "Guest named: CEO of Golden Tech sharing insights",
+          "decision": "existing",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Golden Tech",
+          "slug": "golden-tech",
+          "type": "entity",
+          "relevanceScore": 85,
+          "evidence": "",
+          "reason": "Guest's company explicitly named",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        },
+        {
+          "name": "Scalable systems",
+          "slug": "scalable-systems",
+          "type": "topic",
+          "relevanceScore": 78,
+          "evidence": "",
+          "reason": "Building scalable systems for business growth",
+          "decision": "new",
+          "status": "approved",
+          "source": "title-description"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "AI tools",
+          "reason": "Repeated by 'AI automation' tag - same core idea"
+        },
+        {
+          "name": "Business growth",
+          "reason": "Repeated by 'scalable systems' tag - overlapping concept"
+        },
+        {
+          "name": "Emerging technologies",
+          "reason": "Too vague - not explicitly central enough in title/description"
+        },
+        {
+          "name": "Future of work",
+          "reason": "Mentioned in description but not strongly supported by title focus"
+        },
+        {
+          "name": "Nepal technology potential",
+          "reason": "Generic tag — channel-level geo provides no episode distinction."
+        },
+        {
+          "name": "AI automation",
+          "reason": "Repetitive — overlaps \"AI-powered business\"; the more precise label was kept."
+        }
+      ],
+      "warnings": [],
+      "lastAttempt": {
+        "at": "2026-12-26T08:37:02.950Z",
         "reason": "ok"
       },
       "transcriptSource": "metadata"
